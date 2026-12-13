@@ -106,13 +106,28 @@ hash = "6356201d75018b8aa0fcb626b42e2a34ebea696b312299d5c7879d3c6fc8e36a"
 metafile = true
 
 [[files]]
+file = "mods/better-advancements.pw.toml"
+hash = "1902870887f8aa75b3b1880bc7295d10312265dac408d361aad6019f2cb56872"
+metafile = true
+
+[[files]]
 file = "mods/better-block-entities.pw.toml"
 hash = "5e7a8a550f9e143b502c46aaeb13c02ea4ab60195cf0afe4a3480730a6815ee7"
 metafile = true
 
 [[files]]
+file = "mods/better-clouds.pw.toml"
+hash = "79062465855a530346316a715273db36ed676b6e281d963c816e1cd9066833bb"
+metafile = true
+
+[[files]]
 file = "mods/better-stats.pw.toml"
 hash = "f7bd35be35796bda0bd05e3a10a4a38496f60b50de4626e1a6403ad0011bbcff"
+metafile = true
+
+[[files]]
+file = "mods/bundle-upgrade.pw.toml"
+hash = "71c6fc2d0073a1763156a8e7fe198f9369214f3df14c9f5ff7c337c3bf5316ec"
 metafile = true
 
 [[files]]
@@ -131,6 +146,11 @@ hash = "20ae8988545ab254c96e59c61df18cfd7af58657a8e2badf2d9921af2481912a"
 metafile = true
 
 [[files]]
+file = "mods/continents.pw.toml"
+hash = "c6470012d29a2aa124dfa15c0f272dd1c8383d9444e9d5d933caaa701e0f347e"
+metafile = true
+
+[[files]]
 file = "mods/continuity.pw.toml"
 hash = "aad07f6496bbf478116eaa0e82fa7fbdd022ca755b392029193e1090d76716b3"
 metafile = true
@@ -138,6 +158,11 @@ metafile = true
 [[files]]
 file = "mods/coolrain.pw.toml"
 hash = "3f91f4035a0c10a11cb405cb4a834903b679b848b26a4fb24c9929c96ed16bc6"
+metafile = true
+
+[[files]]
+file = "mods/cosy-critters.pw.toml"
+hash = "6022022510f058ea6ceeac84455b13f79b4a7f8625ec588543d2485d7c3f3571"
 metafile = true
 
 [[files]]
