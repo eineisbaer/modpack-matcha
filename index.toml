@@ -13,14 +13,6 @@ file = "config/Veinminer/settings.json"
 hash = "dec9579f750e448f746da9c6ff71fb4ffa83850add772d36e03e350da0967df1"
 
 [[files]]
-file = "config/crafting_on_a_stick-client.json"
-hash = "2227239cc26613ed961d024fe6b2ce780e09d3a3d4d9a0cb5f81f596cd724853"
-
-[[files]]
-file = "config/crafting_on_a_stick-common.json"
-hash = "1097a599c2683bdd411a5238616607e8df7545dff45776e3aef38c2bf6e9fe70"
-
-[[files]]
 file = "config/creativecore.json"
 hash = "5f08d0878d7f89c6b4c947a49dce368d7738255d44fecf9aad59ec6ae8a4fcef"
 
@@ -89,14 +81,6 @@ file = "config/serilum/collective.json"
 hash = "f41ad25ed0e7d6959ca361b5b837140f8ab178c39b65e6d32cd9359c1d663c5f"
 
 [[files]]
-file = "config/terrablender.toml"
-hash = "499d188162ddcf7fcf450cdcdc96bd41ac582501ecad5ed4a74dd9ed6b01990a"
-
-[[files]]
-file = "config/trinkets.json"
-hash = "0b23e8459020ef90f8c9cbe404c08170c19c1fde8a197972dd924504b70c4445"
-
-[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "059937ac8fc830d100a45b0315c61b74d0ee1f10f210e61dd8af68be03a774c6"
 metafile = true
@@ -157,11 +141,6 @@ hash = "3f91f4035a0c10a11cb405cb4a834903b679b848b26a4fb24c9929c96ed16bc6"
 metafile = true
 
 [[files]]
-file = "mods/crafting-on-a-stick.pw.toml"
-hash = "a1fc9492800aa9088f258fe43513d1f36e6f8cb92ac377c91e32b1c566864bae"
-metafile = true
-
-[[files]]
 file = "mods/crash-assistant.pw.toml"
 hash = "f7909025ba51d36c602efaf988449b66c1d44ab1bfce28ba7f0ad2806f077099"
 metafile = true
@@ -188,52 +167,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "74be5fbedaa3991d5cc0011248f6841b2b798e166f90584099dd2f12c355d8a6"
-metafile = true
-
-[[files]]
-file = "mods/dungeons-and-taverns-ancient-city-overhaul.pw.toml"
-hash = "5345ad1cf3a3a86eb65149e18c5a0de17cbf1b5a0ec58d358346954ed3ee57f1"
-metafile = true
-
-[[files]]
-file = "mods/dungeons-and-taverns-desert-temple-overhaul.pw.toml"
-hash = "14674335dfdb33c7bf7b0d1512d057aaed57558d764372c315ae54aa7c3184e9"
-metafile = true
-
-[[files]]
-file = "mods/dungeons-and-taverns-jungle-temple-overhaul.pw.toml"
-hash = "086920078595847ecf5584a363e63bd352fe8deb6f45366bc812ad6808758c54"
-metafile = true
-
-[[files]]
-file = "mods/dungeons-and-taverns-mineshaft-overhaul.pw.toml"
-hash = "01b692e4d947e1eda3af37d87c5ee7979a88e16e650ce9c9ce3287b063f43d11"
-metafile = true
-
-[[files]]
-file = "mods/dungeons-and-taverns-nether-fortress-overhaul.pw.toml"
-hash = "38867a04e8bc5f3a617c2f27b408467e29b8cf7a939d9bf0c6b0b827c2187843"
-metafile = true
-
-[[files]]
-file = "mods/dungeons-and-taverns-ocean-monument-overhaul.pw.toml"
-hash = "d0ca03cb9cacd44661202f0c581fc26b4dcf25e9e009ec513ba3eade91b8c5de"
-metafile = true
-
-[[files]]
-file = "mods/dungeons-and-taverns-pillager-outpost-overhaul.pw.toml"
-hash = "c5dd1c89f924ad02a42030259ff2ba8d583fd1a732980091c74d67f02826dc18"
-metafile = true
-
-[[files]]
-file = "mods/dungeons-and-taverns-swamp-hut-overhaul.pw.toml"
-hash = "221de7f23dd23e7803452cea7e70dfc20eecd9e2b2998088be5e760247c913d0"
-metafile = true
-
-[[files]]
-file = "mods/dungeons-and-taverns-woodland-mansion-overhaul.pw.toml"
-hash = "2d5606b478d81e0ddd9cbb27593067cc5c705be06ff0e7c3cafccb8813e43e40"
+hash = "1aa14ecadb73cb1e3a6146c786e0a1b5cb0f3045bd35f928f59947ab84979fed"
 metafile = true
 
 [[files]]
@@ -302,11 +236,6 @@ hash = "956925160888e1f05887dc1a5a97ba91ce0288b967d4d1dc826af52c737b1a29"
 metafile = true
 
 [[files]]
-file = "mods/friends-and-foes-beekeeper-hut-fabric.pw.toml"
-hash = "b044dc5ed0d248d679fd802283a86f5515fb3e56f3c07ec04cc5a481ad5e5550"
-metafile = true
-
-[[files]]
 file = "mods/friends-and-foes.pw.toml"
 hash = "1cd214f4beea6460bfe0106c3e02e5ee23579486d7ab9479a75d12fa85982d3e"
 metafile = true
@@ -314,11 +243,6 @@ metafile = true
 [[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "c58c2833133c443be550bcdec3a2438b2dadeae2ebc2c6799e820cce86ce4b95"
-metafile = true
-
-[[files]]
-file = "mods/geckolib.pw.toml"
-hash = "96e6f76c367bf89cc570c0e95a16979806e4c3e24f135878b272e3ef43e00b37"
 metafile = true
 
 [[files]]
@@ -462,6 +386,11 @@ hash = "71caedb7cbca7125255b94204d502a5da3d026c19dc687d68a4475c189f3f434"
 metafile = true
 
 [[files]]
+file = "mods/particle-rain.pw.toml"
+hash = "430704e2f5fff3fce0d1c635090cd56542baeecb16b9768e412f041ff6908cf4"
+metafile = true
+
+[[files]]
 file = "mods/placeholder-api.pw.toml"
 hash = "4d3d2ad41a037af6f78e2a6c2908c4098bb0b5c03ad0d2711a0c0c6df5e7a172"
 metafile = true
@@ -552,23 +481,8 @@ hash = "afac87266f4867ad3ecd4032bfc34179759abaa378a04a3c8c8190949af5f8c1"
 metafile = true
 
 [[files]]
-file = "mods/terrablender.pw.toml"
-hash = "17f6feb3f7bd50b4b4a07caa0ef979ad700ecd2e234d85e95e2a042a770a5059"
-metafile = true
-
-[[files]]
 file = "mods/throwing-disc-backport.pw.toml"
 hash = "2a4429ac54b59fd9101b6672a7760ced4339332a4aeb34f3b258a59d4cd0cb27"
-metafile = true
-
-[[files]]
-file = "mods/trinkets-updated.pw.toml"
-hash = "e42d9b9488b43a065f5e1aafd4e8802a42568a9be4737888ba8d6b2af7a7c500"
-metafile = true
-
-[[files]]
-file = "mods/unlimited-villager-trades.pw.toml"
-hash = "629c51b55eae0c64298e990dc02d3fdf866e162eaa831027baf118c1faf31615"
 metafile = true
 
 [[files]]

@@ -3,7 +3,7 @@
 Minecraft 26.3, Fabric 0.20.1. Um [Matcha Flavoured](https://modrinth.com/mod/matcha-flavoured) herum gebaut, Grundlage ist die Instanz "26.3" von Lars (34 Mods), dazu Extras aus "Modpack Winter 2026".
 
 - Server: `-javaagent:packwiz-agent.jar=<Pack-URL>` vor `-jar server.jar` (siehe `tools/packwiz-agent/`)
-- Distant Horizons ist optional und standardmäßig aus.
+- Distant Horizons ist fest dabei (Vorgabe: bei Matcha immer DH).
 
 ## Ablauf
 
