@@ -192,10 +192,6 @@ hash = "74be5fbedaa3991d5cc0011248f6841b2b798e166f90584099dd2f12c355d8a6"
 metafile = true
 
 [[files]]
-file = "mods/dungeons-and-taverns-6.2.0.jar"
-hash = "ecb5a8694a81b53b8d01aaf01b4d5b34573538d0fbc747abb7518a84128de368"
-
-[[files]]
 file = "mods/dungeons-and-taverns-ancient-city-overhaul.pw.toml"
 hash = "5345ad1cf3a3a86eb65149e18c5a0de17cbf1b5a0ec58d358346954ed3ee57f1"
 metafile = true
