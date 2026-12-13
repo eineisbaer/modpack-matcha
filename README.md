@@ -1,6 +1,6 @@
 # Winter 2026 Matcha (packwiz)
 
-Minecraft 26.4, Fabric 0.20.1. Um [Matcha Flavoured](https://modrinth.com/mod/matcha-flavoured) herum gebaut, dazu die Mods aus "Modpack Winter 2026", die es schon für 26.4 gibt.
+Minecraft 26.3, Fabric 0.20.1. Um [Matcha Flavoured](https://modrinth.com/mod/matcha-flavoured) herum gebaut, Grundlage ist die Instanz "26.3" von Lars (34 Mods), dazu Extras aus "Modpack Winter 2026".
 
 - Server: `-javaagent:packwiz-agent.jar=<Pack-URL>` vor `-jar server.jar` (siehe `tools/packwiz-agent/`)
 - Distant Horizons ist optional und standardmäßig aus.

@@ -1,13 +1,13 @@
 name = "Friends&Foes - Beekeeper Hut (Fabric/Quilt)"
-filename = "beekeeperhut-fabric-3.0.5+mc26.4.jar"
+filename = "beekeeperhut-fabric-3.0.4+mc26.3.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/Kt4RVKEd/versions/PbswkA6Z/beekeeperhut-fabric-3.0.5%2Bmc26.4.jar"
+url = "https://cdn.modrinth.com/data/Kt4RVKEd/versions/PI41XYB4/beekeeperhut-fabric-3.0.4%2Bmc26.3.jar"
 hash-format = "sha512"
-hash = "fe992abf3b0e639937449ad138af54dd040d0872a60093fde07d1d2edb6c2d6c11965ebbcc53a2242ad16d72c8f81f05ddfb9ea6504858ba10084a94609a6a85"
+hash = "4245214d0d7a699438be41164bf7b1fd0904971e4e792bddc5df01cddcf9216403821e05f589591e24fd484fdd2d1fb0e929764693a01f64762191171f036e86"
 
 [update]
 [update.modrinth]
 mod-id = "Kt4RVKEd"
-version = "PbswkA6Z"
+version = "PI41XYB4"

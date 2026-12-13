@@ -1,13 +1,13 @@
 name = "Matcha Flavoured"
-filename = "matcha-flavoured-1.12.11.jar"
+filename = "matcha-flavoured-1.12.10.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/QI0EmgZ1/versions/lyLUwGxl/matcha-flavoured-1.12.11.jar"
+url = "https://cdn.modrinth.com/data/QI0EmgZ1/versions/9Ht6kb4E/matcha-flavoured-1.12.10.jar"
 hash-format = "sha512"
-hash = "572cafd94e75b7135d36fdb5e97667f6fad93b6b2f5dd532b882e57e6744b2a73f7a5e647ed918ea28495f1f6bf0191b9ed4e0737c6d9d0679a72361356b6aa0"
+hash = "5c95a6b48dc163341ebf53ff4fdcfb5dd499d2eb1be769316997ad444f3b3cfd7982d40c97607a7a74645bf2498f99ec4e8815efb387ca000fde38579c973573"
 
 [update]
 [update.modrinth]
 mod-id = "QI0EmgZ1"
-version = "lyLUwGxl"
+version = "9Ht6kb4E"

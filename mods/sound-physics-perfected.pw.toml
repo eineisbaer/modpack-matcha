@@ -1,13 +1,13 @@
 name = "Sound Physics Perfected"
-filename = "sound_physics_perfected-1.18.0+26.4-fabric.jar"
+filename = "sound_physics_perfected-1.18.0+26.3-fabric.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/KS6Hbu9Z/versions/7xFQRRer/sound_physics_perfected-1.18.0%2B26.4-fabric.jar"
+url = "https://cdn.modrinth.com/data/KS6Hbu9Z/versions/Bse3PgQL/sound_physics_perfected-1.18.0%2B26.3-fabric.jar"
 hash-format = "sha512"
-hash = "2e2a5f93036867bc15da6a15233e1ecf41e6eeec3cdb8347b79280ba07c2c22ab550b0148e2771add9056a7e801cbcaffc34576dbe758149bc7cb3cc5bd0bab1"
+hash = "c4c679150236ed2d3eb0c9dfe27bedede05763028b9715deb9bffd9b14ce8df7943d36ecce2854dbfea1c67f19f88511ec0122f842410cc175e2bb05cc11e15b"
 
 [update]
 [update.modrinth]
 mod-id = "KS6Hbu9Z"
-version = "7xFQRRer"
+version = "Bse3PgQL"

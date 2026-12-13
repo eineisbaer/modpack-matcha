@@ -1,13 +1,13 @@
 name = "Bedrock Hotbar"
-filename = "bedrock-hotbar-1.11.4+26.4.jar"
+filename = "bedrock-hotbar-1.11.3-fabric+26.3.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/X1OsYLs1/versions/Rdk3wezK/bedrock-hotbar-1.11.4%2B26.4.jar"
+url = "https://cdn.modrinth.com/data/X1OsYLs1/versions/tFloAmgy/bedrock-hotbar-1.11.3-fabric%2B26.3.jar"
 hash-format = "sha512"
-hash = "b12e4b96dc7eeee6615df507919de324baa29868ad0996818055cfb16dba0f4dec04c17382824a1284730b4ea07c2d6f978aaad3279029a3686daa9c45251f40"
+hash = "e70815e2ec4af8d84d47ec55e0d3b0a9ca022c37738197ea9d72a93cb19ef2aede3a420301714056a964386f8dd4bfb5792f882f55dcf3c458f968d26758ef8d"
 
 [update]
 [update.modrinth]
 mod-id = "X1OsYLs1"
-version = "Rdk3wezK"
+version = "tFloAmgy"

@@ -1,5 +1,5 @@
 name = "Distant Horizons"
-filename = "DistantHorizons-3.4.1-26.4-fabric-neoforge.jar"
+filename = "DistantHorizons-3.4.0-26.3-fabric-neoforge.jar"
 side = "both"
 
 [option]
@@ -8,11 +8,11 @@ default = false
 description = "Distant Horizons: Fernsicht weit über die Render Distance hinaus. Braucht viel RAM und Grafikleistung, nur für starke Rechner."
 
 [download]
-url = "https://cdn.modrinth.com/data/uCdwusMi/versions/6z84fgxm/DistantHorizons-3.4.1-26.4-fabric-neoforge.jar"
+url = "https://cdn.modrinth.com/data/uCdwusMi/versions/76CRwgQe/DistantHorizons-3.4.0-26.3-fabric-neoforge.jar"
 hash-format = "sha512"
-hash = "8202105f68e9f89232dbd8c25e091799974b90207f32f122444800f4267473060630c565c88170fc5eafc6a232c3a70e997d75356151884ce5c417f02a2d0578"
+hash = "b854e1dfb760684031e42937ac972afef870f69861177d33f5987c5839de5d2db4747a6acc73815aae738bff26eade7348a0f9eef2f7a1cb769d504e1b2aab1f"
 
 [update]
 [update.modrinth]
 mod-id = "uCdwusMi"
-version = "6z84fgxm"
+version = "76CRwgQe"

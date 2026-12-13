@@ -1,13 +1,13 @@
 name = "Default Options"
-filename = "defaultoptions-fabric-26.4-26.4.0.1.jar"
+filename = "defaultoptions-fabric-26.3-26.3.0.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/WEg59z5b/versions/o3R7OULS/defaultoptions-fabric-26.4-26.4.0.1.jar"
+url = "https://cdn.modrinth.com/data/WEg59z5b/versions/YluujUg3/defaultoptions-fabric-26.3-26.3.0.1.jar"
 hash-format = "sha512"
-hash = "8eee1b5dcee8e6b10b0a941323d34b1d7ac0b5411fca4c2e66eef0e53e0c4a9e32d42c1933d8690029079b715b90005b56944e071e685425188c11945af43106"
+hash = "d7a06faf92b1a1c7154abde1fc19a35c24978ae7a52064a35fa3352cb46c0eae3e8a7682eb02872c6eeab89a1e50af090312d95166b605f9a92bf9c8b349e378"
 
 [update]
 [update.modrinth]
 mod-id = "WEg59z5b"
-version = "o3R7OULS"
+version = "YluujUg3"
