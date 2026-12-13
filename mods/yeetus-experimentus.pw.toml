@@ -1,0 +1,13 @@
+name = "Yeetus Experimentus"
+filename = "yeetusexperimentus-fabric-26.4.0.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/HaaH232J/versions/fjytfx6Z/yeetusexperimentus-fabric-26.4.0.1.jar"
+hash-format = "sha512"
+hash = "327ed8722138f5f1af97e895b8b55baa022c89f439a76dc182ae327fc8b79dd70b5dadcc789cf421e2321489be7e9c6ffcc261e76afd0a9d8293e91d2f04245d"
+
+[update]
+[update.modrinth]
+mod-id = "HaaH232J"
+version = "fjytfx6Z"

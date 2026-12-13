@@ -1,0 +1,13 @@
+name = "Winter 2026 Matcha"
+author = "lars"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "fba5a5bb396ddbf7e900fd1b6f7cb428c9995e6f033ffa03b8b17954b395cd3f"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.4"

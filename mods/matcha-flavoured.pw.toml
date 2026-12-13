@@ -1,0 +1,13 @@
+name = "Matcha Flavoured"
+filename = "matcha-flavoured-1.12.11.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/QI0EmgZ1/versions/lyLUwGxl/matcha-flavoured-1.12.11.jar"
+hash-format = "sha512"
+hash = "572cafd94e75b7135d36fdb5e97667f6fad93b6b2f5dd532b882e57e6744b2a73f7a5e647ed918ea28495f1f6bf0191b9ed4e0737c6d9d0679a72361356b6aa0"
+
+[update]
+[update.modrinth]
+mod-id = "QI0EmgZ1"
+version = "lyLUwGxl"

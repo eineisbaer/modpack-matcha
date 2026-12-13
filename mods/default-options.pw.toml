@@ -1,0 +1,13 @@
+name = "Default Options"
+filename = "defaultoptions-fabric-26.4-26.4.0.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/WEg59z5b/versions/o3R7OULS/defaultoptions-fabric-26.4-26.4.0.1.jar"
+hash-format = "sha512"
+hash = "8eee1b5dcee8e6b10b0a941323d34b1d7ac0b5411fca4c2e66eef0e53e0c4a9e32d42c1933d8690029079b715b90005b56944e071e685425188c11945af43106"
+
+[update]
+[update.modrinth]
+mod-id = "WEg59z5b"
+version = "o3R7OULS"

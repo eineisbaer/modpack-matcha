@@ -1,0 +1,13 @@
+name = "Lithostitched"
+filename = "lithostitched-2.0.8-fabric-26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XaDC71GB/versions/aoNPsgHK/lithostitched-2.0.8-fabric-26.4.jar"
+hash-format = "sha512"
+hash = "599b4b25c2704258a5b7bec1bfd7a30db9969586086d027fb85eda48fe7c09a959b50d2062b4f290ae7921f0456fe8fc56173915613fe9682de6369df31dc1d7"
+
+[update]
+[update.modrinth]
+mod-id = "XaDC71GB"
+version = "aoNPsgHK"

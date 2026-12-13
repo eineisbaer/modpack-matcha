@@ -1,0 +1,13 @@
+name = "Serene Seasons"
+filename = "SereneSeasons-fabric-26.4-26.1.2.0.13.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/e0bNACJD/versions/i1k80doX/SereneSeasons-fabric-26.4-26.1.2.0.13.jar"
+hash-format = "sha512"
+hash = "095609b4ed384b4c1bce3524efb2c3532451161262d9660332825177730604656e4ffe4128347de948535b7f44eb3dce0211eb165edcd556c9ccb69ec32ee175"
+
+[update]
+[update.modrinth]
+mod-id = "e0bNACJD"
+version = "i1k80doX"

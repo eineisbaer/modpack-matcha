@@ -1,0 +1,13 @@
+name = "Enderscape"
+filename = "enderscape-fabric-3.0.7+mc26.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/btCrWvHr/versions/8CCGzttJ/enderscape-fabric-3.0.7%2Bmc26.4.jar"
+hash-format = "sha512"
+hash = "26dc25d2f2486dd7abe6b3c2add60657c2cdad889185724d1398a886d8004787c140a98764f73f20984d9de9af1ae4d6d6c60196e4b1b83887d458f5a51cb400"
+
+[update]
+[update.modrinth]
+mod-id = "btCrWvHr"
+version = "8CCGzttJ"

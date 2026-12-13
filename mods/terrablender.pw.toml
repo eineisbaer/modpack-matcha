@@ -1,0 +1,13 @@
+name = "TerraBlender"
+filename = "TerraBlender-fabric-26.4-26.3.0.0.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/kkmrDlKT/versions/H1lq3W61/TerraBlender-fabric-26.4-26.3.0.0.10.jar"
+hash-format = "sha512"
+hash = "288b1b752107060522aff767ce60585c22c7932c9b51dc1c33c7c2e0ce7fdb83cb1d5ba92866911c9dac7780e4f3e22b833f3e6b97479bdb428507d0173ad5cf"
+
+[update]
+[update.modrinth]
+mod-id = "kkmrDlKT"
+version = "H1lq3W61"

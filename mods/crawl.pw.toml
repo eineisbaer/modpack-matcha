@@ -1,0 +1,13 @@
+name = "Crawl"
+filename = "crawl-mc26.4-fabric-0.15.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/H1JOVjhn/versions/72ekXoj8/crawl-mc26.4-fabric-0.15.2.jar"
+hash-format = "sha512"
+hash = "01f85836bda0c177f5b7e25db96f4e35d56173dfa6cad29193b7348d8358ac31e8ffa1582414c303e3431cab402bb76ce54034f4891f1bec542ef35de1529470"
+
+[update]
+[update.modrinth]
+mod-id = "H1JOVjhn"
+version = "72ekXoj8"

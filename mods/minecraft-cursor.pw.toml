@@ -1,0 +1,13 @@
+name = "Cursors Extended"
+filename = "cursors_extended-fabric-4.2.1+26.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/o5fhgLeQ/versions/VAq7QTS6/cursors_extended-fabric-4.2.1%2B26.4.jar"
+hash-format = "sha512"
+hash = "045f39f284d58924a6d2065745c0bba552edd177fb4b514b1e378460b4a9f7785934bad9598f6b46ebc141b77154d5cf0ee7a1bdf1a7e19d1daf4535b4cce68e"
+
+[update]
+[update.modrinth]
+mod-id = "o5fhgLeQ"
+version = "VAq7QTS6"

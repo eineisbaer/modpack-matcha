@@ -1,0 +1,13 @@
+name = "Dungeons and Taverns Mineshaft Overhaul"
+filename = "dungeons-and-taverns-mineshaft-overhaul-2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ozLFhOy3/versions/CnxpNFQ2/dungeons-and-taverns-mineshaft-overhaul-2.1.jar"
+hash-format = "sha512"
+hash = "660bdd7c93914f70e0bce1007ed60498046e36f5e87f8c56e1776dc4b8c5fc7047844a67b169cf57b13c1a301c6851b6c16f64722387ef5ed30abbee49c507dd"
+
+[update]
+[update.modrinth]
+mod-id = "ozLFhOy3"
+version = "CnxpNFQ2"
