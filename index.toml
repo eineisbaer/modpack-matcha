@@ -81,6 +81,10 @@ file = "config/serilum/collective.json"
 hash = "f41ad25ed0e7d6959ca361b5b837140f8ab178c39b65e6d32cd9359c1d663c5f"
 
 [[files]]
+file = "config/voicechat/voicechat-server.properties"
+hash = "c49ee516dbf32707c33c4ec363cf3fc8135a74fd77d563ea70877c8092e99b64"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "059937ac8fc830d100a45b0315c61b74d0ee1f10f210e61dd8af68be03a774c6"
 metafile = true
