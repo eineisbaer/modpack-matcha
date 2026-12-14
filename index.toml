@@ -101,6 +101,11 @@ hash = "1a23a853305b3f85d9441b3825fe616a92a4b198b059550ff9c6655f48127cc8"
 metafile = true
 
 [[files]]
+file = "mods/autofish-for-everyone.pw.toml"
+hash = "40addceb63ae8add0c561414f838db5da777f471a07eb351f161124a7d74d2a9"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "6dfc11687f0e0f28dbda4b13c0f809460f569c20cabd2d6714889d3f5344ec06"
 metafile = true
@@ -518,11 +523,6 @@ metafile = true
 [[files]]
 file = "mods/simple-voice-chat.pw.toml"
 hash = "7afcf5614a586c30d89923ee14be0b00ad3ab1ca5c29a024f585576850f9b1bb"
-metafile = true
-
-[[files]]
-file = "mods/simpleautofish.pw.toml"
-hash = "3fe0c106882d3e82c96ee323ac8c0ce1490ebcea197dc120c69c23b1fc8b03e0"
 metafile = true
 
 [[files]]
