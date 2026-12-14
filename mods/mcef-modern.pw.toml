@@ -1,0 +1,18 @@
+name = "MCEF Modern"
+filename = "mcef-modern-0.3.4+mc26.3.jcef146.0.10.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/YJFfu5pH/versions/rvRKYtFe/mcef-modern-0.3.4%2Bmc26.3.jcef146.0.10.jar"
+hash-format = "sha512"
+hash = "1c77181f77cdbd3d324620e312d12fbd67deb8a2e2856b8a43641ec279a0a03a424bf226bca5b80f40bcaf96600121f4356ef53319dc5170d5cb0422acab0932"
+
+[update]
+[update.modrinth]
+mod-id = "YJFfu5pH"
+version = "rvRKYtFe"
+
+[option]
+optional = true
+default = true
+description = "Chromium im Spiel (fuer Wikicraft Spotlight). Laedt beim ersten Start Browser-Dateien nach. Mit Vulkan ungetestet: bei Absturz hier ausschalten."

@@ -18,7 +18,7 @@ hash = "5f08d0878d7f89c6b4c947a49dce368d7738255d44fecf9aad59ec6ae8a4fcef"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "d8a8dbb97102d08952a5742e3d94a1f654ac86857a6c51efe4f5cc560eec1e3f"
+hash = "f7955ad63de0e52f6c584f7f87e38f9b2b2f9f329a230b457e42d4dfdb6f593c"
 
 [[files]]
 file = "config/enderscape.json5"
@@ -221,6 +221,16 @@ hash = "d7430347e7f07205e58f22a5689aba739088bb69647cf2c070f40ea320eac205"
 metafile = true
 
 [[files]]
+file = "mods/effect-insights.pw.toml"
+hash = "7482276fdf19380ecba5008a46d310b27606a98ac4581e6e8b892f366b6cb6a3"
+metafile = true
+
+[[files]]
+file = "mods/enchantment-insights.pw.toml"
+hash = "e4c443011b53352ce0fe4aaef219370a1e72475b059b7d68180224567eabd20a"
+metafile = true
+
+[[files]]
 file = "mods/enderscape.pw.toml"
 hash = "4d6cb814f69850d5b63bee013531a7b43a36b96f784f62fee7edca47c6b1f595"
 metafile = true
@@ -283,6 +293,11 @@ metafile = true
 [[files]]
 file = "mods/glitchcore.pw.toml"
 hash = "91ecd94661955cc5d785c021de60311462afac1e0b827e53a7f926c1f7131f99"
+metafile = true
+
+[[files]]
+file = "mods/hey-wiki.pw.toml"
+hash = "cd8e671bb4d3df61413c2b0bdd53307c936b2bcfded27b0db2d15225c283f7ed"
 metafile = true
 
 [[files]]
@@ -363,6 +378,11 @@ metafile = true
 [[files]]
 file = "mods/matcha-flavoured.pw.toml"
 hash = "2c914ea280d63695d7c2a2b98f275f6be3431f5adbc0b52db00a956f97546bce"
+metafile = true
+
+[[files]]
+file = "mods/mcef-modern.pw.toml"
+hash = "4b7e80eef58265dedc27a60cf85655834ce175604a42885d67d81d6489dc13ce"
 metafile = true
 
 [[files]]
@@ -531,6 +551,11 @@ hash = "654073f6a13203019cd895e3a4d2d531efc1c40f1f1c385b082473584ff0af48"
 metafile = true
 
 [[files]]
+file = "mods/wikicraft-spotlight.pw.toml"
+hash = "e8e80f06fc8bfeeb25165549aeb29682541ad510f7f48464b51b86d3fce0df66"
+metafile = true
+
+[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "2009ef28173970816de48ebb22904d403295b8b8c5ecef3681b87b6344f943f1"
 metafile = true
@@ -554,3 +579,19 @@ metafile = true
 file = "mods/zoomify.pw.toml"
 hash = "4fa27db712e72f48716f02f00752fa3f34ab0305690f81ed8c241f3f829daeee"
 metafile = true
+
+[[files]]
+file = "resourcepacks/matcha-wiki-heywiki/assets/heywiki/lang/de_de.json"
+hash = "36d927886bd32aa485e59b7263adbbdc7286368f70512f8d934879ee8298f0f2"
+
+[[files]]
+file = "resourcepacks/matcha-wiki-heywiki/assets/heywiki/lang/en_us.json"
+hash = "36d927886bd32aa485e59b7263adbbdc7286368f70512f8d934879ee8298f0f2"
+
+[[files]]
+file = "resourcepacks/matcha-wiki-heywiki/assets/heywiki/wiki_family/matcha.json"
+hash = "67affdae48043de420af05da37b2d787635385eba3e95371c12441814b4e25c6"
+
+[[files]]
+file = "resourcepacks/matcha-wiki-heywiki/pack.mcmeta"
+hash = "0090e2d58b671616f34b3f91f80c845777eb0247b220e3600f3061104c005b1b"

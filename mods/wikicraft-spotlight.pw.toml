@@ -1,0 +1,18 @@
+name = "Wikicraft Spotlight"
+filename = "wikicraft-spotlight-2.2.0+mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/hNhDyl9j/versions/70yKz9T9/wikicraft-spotlight-2.2.0%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "62d448cdd7ebcff90879b42e41539e95ced10029b17c02ddc5e2565035abbb5d12ba820733f47861ede0e4880453dd50773e66e29d99d4c0abb2ed60e2a5388b"
+
+[update]
+[update.modrinth]
+mod-id = "hNhDyl9j"
+version = "70yKz9T9"
+
+[option]
+optional = true
+default = true
+description = "Minecraft Wiki im Spiel lesen (Taste G). Braucht MCEF Modern."

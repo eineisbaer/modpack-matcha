@@ -1,0 +1,13 @@
+name = "Effect Insights"
+filename = "effectinsights-v26.3.1-mc26.3.x+fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Kw73iLDq/versions/GvKsRHna/effectinsights-v26.3.1-mc26.3.x%2Bfabric.jar"
+hash-format = "sha512"
+hash = "3d56a7889868ced613b7cf20022e2db09eb0960095faffe54cce934fbeff77e4c33aedaea66a6a24b903c26a42cd56779ffce80113c157c078ebb2556fb0e36d"
+
+[update]
+[update.modrinth]
+mod-id = "Kw73iLDq"
+version = "GvKsRHna"

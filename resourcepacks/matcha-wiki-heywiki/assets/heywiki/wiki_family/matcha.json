@@ -1,0 +1,19 @@
+{
+  "namespace": [
+    "matcha"
+  ],
+  "wikis": [
+    {
+      "article_url": "https://matchaflavou.red/w/%s",
+      "search_url": "https://matchaflavou.red/?search=%s",
+      "random_article": "Matcha_Flavoured_Wiki",
+      "excerpt": "none",
+      "language": {
+        "wiki_language": "en",
+        "main": true,
+        "default": "en_us",
+        "regex": ".*"
+      }
+    }
+  ]
+}
