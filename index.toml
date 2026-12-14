@@ -376,6 +376,11 @@ hash = "6d38d38bccfdea85c52d86f8dde99b07df6d9171534c1b8112cab730dbe09147"
 metafile = true
 
 [[files]]
+file = "mods/ly-recall-potion.pw.toml"
+hash = "41c384f607b5d60bad0a2bd5f4d2eb5a579546c834c24c35e1bfb39fbbe40858"
+metafile = true
+
+[[files]]
 file = "mods/map-in-slot.pw.toml"
 hash = "5b6415b1b2a1606b4bb61cc08f808f3b1c295b519a3e0158f3301f0ccd0d2b68"
 metafile = true
