@@ -471,6 +471,11 @@ hash = "279d7c9d5c8f3c2ba00181c7be8b4de3d6f51174301cb9eff632db1cb34a5477"
 metafile = true
 
 [[files]]
+file = "mods/pro-placer.pw.toml"
+hash = "0eaa20878863dd31be764630aa4652bd029235ccf3de1c8e242588879489d167"
+metafile = true
+
+[[files]]
 file = "mods/punchy-fpa.pw.toml"
 hash = "0d3a998403deb41fd23ef0bed98fe7ec5cfeea92a265c39fe235b05d7a275b19"
 metafile = true
