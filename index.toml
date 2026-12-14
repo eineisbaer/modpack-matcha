@@ -21,6 +21,11 @@ file = "config/defaultoptions/options.txt"
 hash = "f7955ad63de0e52f6c584f7f87e38f9b2b2f9f329a230b457e42d4dfdb6f593c"
 
 [[files]]
+file = "config/distanthorizons-server.pw.toml"
+hash = "770533e4aaa82bb6aab6eb8bc84b8b52d9068535f68a1d8f4b2bffb316261aef"
+metafile = true
+
+[[files]]
 file = "config/enderscape.json5"
 hash = "34496340228d8e5fef1010c60391a834fc73fcf3830f781437ad704adca20e70"
 

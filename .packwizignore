@@ -5,3 +5,4 @@ README.md
 *.sh
 .DS_Store
 tools/
+server-config/

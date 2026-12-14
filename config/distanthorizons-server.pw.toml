@@ -1,0 +1,8 @@
+name = "Distant Horizons Server-Config"
+filename = "DistantHorizons.toml"
+side = "server"
+
+[download]
+url = "https://raw.githubusercontent.com/eineisbaer/modpack-matcha/main/server-config/DistantHorizons.toml"
+hash-format = "sha256"
+hash = "6c69a2c1abfd27088c2d58e3f5919492e9231daa4930e9f48b0af4c53134f344"
