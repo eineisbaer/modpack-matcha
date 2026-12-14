@@ -25,7 +25,7 @@ Getestet am 2026-12-13 mit einem lokalen Fabric-Server: 144 Mods geladen, `minec
 
 ## Bewusst nicht dabei
 
-Nach den Hinweisen des Matcha-Autors ("Things that will make your experience worse"): keine Mods, die Dörfer oder Strukturen nachrüsten (Dungeons and Taverns komplett raus), kein Unlimited Villager Trades, kein Crafting on a Stick. JEI bleibt auf Wunsch von Lars drin.
+Nach den Hinweisen des Matcha-Autors ("Things that will make your experience worse"): keine Mods, die Dörfer oder Strukturen nachrüsten (Dungeons and Taverns komplett raus), kein Unlimited Villager Trades, kein Crafting on a Stick. Seit 2026-12-14 auch kein Friends&Foes (Mob-Vote-Mobs, Illager-Ausbau, Items außerhalb von Matchas Progression; der Autor will Illager eher umbauen) und kein Raid Restorer (macht Raid-Farmen wieder möglich, Matcha ist gegen Farmen). JEI bleibt auf Wunsch von Lars drin.
 
 ## Ablauf
 

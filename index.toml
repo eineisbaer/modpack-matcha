@@ -41,10 +41,6 @@ file = "config/forgeconfigapiport.toml"
 hash = "647ad92f7bdc5e0ccef37d6e7386b08f2a19715b77742202f2f9048fb14e0dec"
 
 [[files]]
-file = "config/friendsandfoes.json"
-hash = "a91aa938897aad0ea78363f8640d5557d7b09ab4562f939e9b9849d29bc9a7b1"
-
-[[files]]
 file = "config/inventoryessentials-common.toml"
 hash = "1fdc3e43ad6d8c7a03834fce548e5557151f5f16128bb59ac21cf69fe7cbeec8"
 
@@ -280,11 +276,6 @@ hash = "956925160888e1f05887dc1a5a97ba91ce0288b967d4d1dc826af52c737b1a29"
 metafile = true
 
 [[files]]
-file = "mods/friends-and-foes.pw.toml"
-hash = "1cd214f4beea6460bfe0106c3e02e5ee23579486d7ab9479a75d12fa85982d3e"
-metafile = true
-
-[[files]]
 file = "mods/fzzy-config.pw.toml"
 hash = "c58c2833133c443be550bcdec3a2438b2dadeae2ebc2c6799e820cce86ce4b95"
 metafile = true
@@ -452,11 +443,6 @@ metafile = true
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "61feaeb337fd86220304e66f63d1346339e6330c18a1a3f733a4ac12ddd840db"
-metafile = true
-
-[[files]]
-file = "mods/raid-restore.pw.toml"
-hash = "d1479c885029c3abbca36ae08e894792fce51fdfb016bdb8c77cac46de5e13fa"
 metafile = true
 
 [[files]]
