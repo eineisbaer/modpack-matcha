@@ -96,6 +96,11 @@ hash = "1a23a853305b3f85d9441b3825fe616a92a4b198b059550ff9c6655f48127cc8"
 metafile = true
 
 [[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "6dfc11687f0e0f28dbda4b13c0f809460f569c20cabd2d6714889d3f5344ec06"
+metafile = true
+
+[[files]]
 file = "mods/balm.pw.toml"
 hash = "3f529d5fd5e99dbcba1364cfc68eefc9235e6956dcd05f4c6554116f89d9c9c9"
 metafile = true
@@ -128,6 +133,11 @@ metafile = true
 [[files]]
 file = "mods/bundle-upgrade.pw.toml"
 hash = "71c6fc2d0073a1763156a8e7fe198f9369214f3df14c9f5ff7c337c3bf5316ec"
+metafile = true
+
+[[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "21d83b437d13e672c12f4760320c0b487ab8fbc6bd5f5a4a051ef54a44ebea21"
 metafile = true
 
 [[files]]
@@ -193,6 +203,11 @@ metafile = true
 [[files]]
 file = "mods/distanthorizons.pw.toml"
 hash = "1aa14ecadb73cb1e3a6146c786e0a1b5cb0f3045bd35f928f59947ab84979fed"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "4b17d4ef5dd3aece981665024cfeac12b88f869ca104ee276397543ef35b102b"
 metafile = true
 
 [[files]]
@@ -438,6 +453,11 @@ metafile = true
 [[files]]
 file = "mods/raid-restore.pw.toml"
 hash = "d1479c885029c3abbca36ae08e894792fce51fdfb016bdb8c77cac46de5e13fa"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "1c160383081575a11e08d6cfc5594ab9c73ce5616044bc9de980d6cad28184f4"
 metafile = true
 
 [[files]]

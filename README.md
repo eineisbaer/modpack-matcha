@@ -4,6 +4,8 @@ Minecraft 26.3, Fabric 0.20.1. Um [Matcha Flavoured](https://modrinth.com/mod/ma
 
 - Server: `-javaagent:packwiz-agent.jar=<Pack-URL>` vor `-jar server.jar` (siehe `tools/packwiz-agent/`)
 - Distant Horizons ist fest dabei (Vorgabe: bei Matcha immer DH).
+- Leistung: C2ME (Server und Einzelspieler), Sodium mit Reese's Sodium Options, Iris, Lithium, Dynamic FPS, BadOptimizations, Mod Menu.
+- Distant Horizons SeedGen 0.9.1 ist **nicht** drin: gebaut für DH 3.3.x, mit DH 3.4.0 scheitert ein Mixin (`WorldGeneratorInjectorAccessor`, Feld `worldGeneratorByLevelWrapper` fehlt) und die LOD-Erzeugung am Server hängt in einer Fehlerschleife. DH auf 3.3.4 zurück geht nicht, Iris 1.12.3 schließt `distanthorizons <=3.3.4` aus. Wieder prüfen, wenn SeedGen ein Update für DH 3.4 bekommt.
 - Vom Matcha-Autor empfohlen und drin: Bundle Upgrade, Continents, Cosy Critters, Better Advancements, Better Clouds, Particle Rain.
 
 ## Neue Welt (Vorgaben des Matcha-Autors)
