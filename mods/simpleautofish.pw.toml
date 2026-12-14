@@ -1,0 +1,13 @@
+name = "Simple AutoFish"
+filename = "simpleautofish-1.1.0+mc26.3.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/1hUeZUZY/versions/8Wfg7ick/simpleautofish-1.1.0%2Bmc26.3.jar"
+hash-format = "sha512"
+hash = "7258c9bbb676f0c7a2be73bad71d37a8b72b5623aa7590d331ff984aadafd1205f93413fd6780c4a8dc44cac5bbcda5fc252590b0fb10271a0db7d7a10ef63f9"
+
+[update]
+[update.modrinth]
+mod-id = "1hUeZUZY"
+version = "8Wfg7ick"
